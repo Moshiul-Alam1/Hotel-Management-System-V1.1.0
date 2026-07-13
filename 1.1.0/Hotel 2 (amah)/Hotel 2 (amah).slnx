@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Hotel 2 (amah)/Hotel 2 (amah).csproj" Id="438d2380-e47e-46b4-83dd-a7a21a923c98" />
+  <Project Path="HotelSetup/HotelSetup.vdproj" Type="Installer">
+    <Build />
+  </Project>
+</Solution>

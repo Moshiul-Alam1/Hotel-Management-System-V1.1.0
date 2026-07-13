@@ -1,0 +1,8 @@
+if you want to delete you all date (database) permanently after uninstall (or with out uninstall) the hotel management system 
+
+for uninstall the softwer : [ control panel -> programs -> ..... -> .... ]
+
+		setp 1 => on the windows search bur write "run" 
+		setp 2 => then open the panel then search "%programdata%" CLICK ok 
+		step 3 => you need to find this folder "Hotel_2_amah" then delete the folder . (all data will be deleted) 
+		

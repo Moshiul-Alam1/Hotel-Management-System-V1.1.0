@@ -1,0 +1,32 @@
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\bin\Debug\Database\HotelDBAmah.mdf
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\bin\Debug\Database\HotelDBAmah_log.ldf
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\bin\Debug\Hotel 2 (amah).exe.config
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\bin\Debug\Hotel 2 (amah).exe.manifest
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\bin\Debug\Hotel 2 (amah).application
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\bin\Debug\Hotel 2 (amah).exe
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\bin\Debug\Hotel 2 (amah).pdb
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\bin\Debug\Guna.UI2.dll
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel 2 (amah).csproj.AssemblyReference.cache
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel_2__amah_.AllUserControl.UC_aboutSoftwer.resources
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel_2__amah_.AllUserControl.UC_aboutSoft_about.resources
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel_2__amah_.AllUserControl.UC_aboutSoft_instruction.resources
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel_2__amah_.AllUserControl.UC_AllUserHistory.resources
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel_2__amah_.AllUserControl.UC_checkOut.resources
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel_2__amah_.AllUserControl.UC_customarDetails.resources
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel_2__amah_.AllUserControl.UC_CustomarReg.resources
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel_2__amah_.AllUserControl.UC_roomManagement.resources
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel_2__amah_.AllUserControl.UC_userManagement.resources
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel_2__amah_.AllUserControl.UC_userMang_AcMang.resources
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel_2__amah_.AllUserControl.UC_userMang_ActiveUser.resources
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel_2__amah_.AllUserControl.UC_UserMang_registation.resources
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel_2__amah_.Forget_Password.resources
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel_2__amah_.LoginPage.resources
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel_2__amah_.mainPage.resources
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel_2__amah_.Properties.Resources.resources
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel 2 (amah).csproj.GenerateResource.cache
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel 2 (amah).csproj.CoreCompileInputs.cache
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel 2 (amah).exe.manifest
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel 2 (amah).application
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel 2 .558FE0EF.Up2Date
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel 2 (amah).exe
+C:\Users\Ridoy\source\repos\Hotel 2 (amah)\Hotel 2 (amah)\obj\Debug\Hotel 2 (amah).pdb
